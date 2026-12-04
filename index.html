@@ -1,389 +1,1639 @@
-<!DOCTYPE html>
-<html lang="pt-br" class="no-js">
+<!doctype html>
+<html lang="pt-BR">
   <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge"> 
-    <title>Lucas Vieira</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
-    <meta name="description" content="Curriculum vitae Lucas Vieira" />
-    <meta name="keywords" content="curriculo, vitae, geek, university, git, github" />
-    <link rel="shortcut icon" href="images/66380573.png">
-
-    <link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
-    <link rel="stylesheet" href="css/normalize.css" type="text/css">
-    <link rel="stylesheet" href="css/animate.css" type="text/css">
-    <link rel="stylesheet" href="css/transition-animations.css" type="text/css">
-    <link rel="stylesheet" href="css/owl.carousel.css" type="text/css">
-    <link rel="stylesheet" href="css/magnific-popup.css" type="text/css">
-    <link rel="stylesheet" href="css/main-green.css" type="text/css">
-    <script src="js/jquery-2.1.3.min.js"></script>
-    <script src="js/modernizr.custom.js"></script>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Lucas Vieira | Currículo</title>
+    <meta
+      name="description"
+      content="Currículo de Lucas Vieira, engenheiro de software em Navegantes, SC. Experiência com PHP, Java, microsserviços e aplicações mobile."
+    />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="css/profile.css" />
+    <script defer src="assets/gsap.min.js"></script>
+    <script defer src="assets/ScrollTrigger.min.js"></script>
+    <script defer src="assets/SplitText.min.js"></script>
+    <script defer src="js/profile.js"></script>
   </head>
-
-  <body class="material-template">
-    <!-- Loading animation -->
-    <div class="preloader">
-      <div class="preloader-animation">
-        <div class="preloader-spinner">
-        </div>
-      </div>
+  <body id="home">
+    <div class="circuit-background" aria-hidden="true">
+      <svg
+        class="circuit-traces"
+        viewBox="0 0 1200 800"
+        preserveAspectRatio="xMidYMid slice"
+        focusable="false"
+      >
+        <defs>
+          <path
+            id="trace-upper"
+            pathLength="100"
+            d="M-60 150h275l56-56h210l30 30h240l50-50h470"
+          />
+          <path
+            id="trace-middle"
+            pathLength="100"
+            d="M1260 376H958l-50 50H724l-35-35H436l-54 54H-60"
+          />
+          <path
+            id="trace-lower"
+            pathLength="100"
+            d="M-60 690h200l56-56h370l35 35h229l50-50h380"
+          />
+          <path id="branch-upper" pathLength="100" d="M575 124v46l38 38h102" />
+          <path
+            id="branch-middle"
+            pathLength="100"
+            d="M436 391v-58l-48-48H266"
+          />
+          <path
+            id="branch-lower"
+            pathLength="100"
+            d="M650 669v-72l-44-44h-94"
+          />
+          <path id="branch-right" pathLength="100" d="M958 376v73l50 50h70" />
+        </defs>
+        <g class="trace-lines">
+          <use href="#trace-upper" />
+          <use href="#trace-middle" />
+          <use href="#trace-lower" />
+        </g>
+        <g class="trace-signals">
+          <use href="#trace-upper" />
+          <use href="#trace-middle" />
+          <use href="#trace-lower" />
+        </g>
+        <g class="circuit-branch branch-upper">
+          <use class="trace-lines" href="#branch-upper" />
+          <use class="branch-signal" href="#branch-upper" />
+          <circle class="terminal" cx="715" cy="208" r="2.8" />
+          <circle class="terminal-ring" cx="715" cy="208" r="5" />
+        </g>
+        <g class="circuit-branch branch-middle">
+          <use class="trace-lines" href="#branch-middle" />
+          <use class="branch-signal" href="#branch-middle" />
+          <circle class="terminal" cx="266" cy="285" r="2.8" />
+          <circle class="terminal-ring" cx="266" cy="285" r="5" />
+        </g>
+        <g class="circuit-branch branch-lower">
+          <use class="trace-lines" href="#branch-lower" />
+          <use class="branch-signal" href="#branch-lower" />
+          <circle class="terminal" cx="512" cy="553" r="2.8" />
+          <circle class="terminal-ring" cx="512" cy="553" r="5" />
+        </g>
+        <g class="circuit-branch branch-right">
+          <use class="trace-lines" href="#branch-right" />
+          <use class="branch-signal" href="#branch-right" />
+          <circle class="terminal" cx="1078" cy="499" r="2.8" />
+          <circle class="terminal-ring" cx="1078" cy="499" r="5" />
+        </g>
+      </svg>
     </div>
-    <!-- /Loading animation -->
-
-    <div id="page" class="page">
-      <!-- Header -->
-      <header id="site_header" class="header mobile-menu-hide">
-        <div class="header-content">
-          <div class="site-title-block mobile-hidden">
-            <a href="#home"><div class="site-title">Lucas <span>Vieira</span></div></a>
-          </div>
-
-          <!-- Navigation -->
-          <div class="site-nav">
-            <!-- Main menu -->
-            <ul id="nav" class="site-main-menu">
-              <li>
-                <a class="pt-trigger" href="#home">Início</a>
-              </li>
-              <li>
-                <a class="pt-trigger" href="#resume">Currículo</a>
-              </li>
-            </ul>
-            <!-- /Main menu -->
-          </div>
-          <!-- Navigation -->
-        </div>
-      </header>
-      <!-- /Header -->
-
-      <!-- Mobile Header -->
-      <div class="mobile-header mobile-visible">
-        <div class="mobile-logo-container">
-          <div class="mobile-site-title">Lucas Vieira</div>
-        </div>
-
-        <a class="menu-toggle mobile-visible">
-          <i class="fa fa-bars"></i>
+    <svg class="icon-filters" aria-hidden="true" width="0" height="0">
+      <defs>
+        <filter id="tech-accent" color-interpolation-filters="sRGB">
+          <feFlood class="tech-ink" />
+          <feComposite in2="SourceGraphic" operator="in" />
+        </filter>
+        <filter id="tech-accent-shaded" color-interpolation-filters="sRGB">
+          <feColorMatrix
+            type="matrix"
+            values="0 0 0 0 0
+                                                0 0 0 0 0
+                                                0 0 0 0 0
+                                                0.18 0.40 0.32 0 0.10"
+          />
+          <feComposite in2="SourceGraphic" operator="in" result="shading" />
+          <feFlood class="tech-ink" />
+          <feComposite in2="shading" operator="in" />
+        </filter>
+      </defs>
+    </svg>
+    <a href="#perfil" class="skip">Pular para o conteúdo</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home" aria-label="Lucas Vieira, início">
+          <img src="images/lucas-vieira.webp" alt="" width="36" height="36" />
+          Lucas Vieira
         </a>
+        <nav aria-label="Principal">
+          <a href="#perfil">Perfil</a><a href="#resume">Experiência</a
+          ><a href="#formacao">Formação</a>
+        </nav>
+        <div class="header-contacts">
+          <a
+            class="contact-shortcut"
+            href="https://wa.me/5547991929014?text=Ol%C3%A1%2C+Lucas%21+Vi+seu+curr%C3%ADculo+e+gostaria+de+conversar+sobre+uma+vaga."
+            aria-label="WhatsApp"
+            title="WhatsApp"
+          >
+            <img
+              alt=""
+              width="20"
+              height="20"
+              src="assets/contact-whatsapp.svg"
+            />
+          </a>
+          <a
+            class="contact-shortcut"
+            href="https://www.linkedin.com/in/lucasvieira96/"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <img
+              alt=""
+              width="20"
+              height="20"
+              src="assets/contact-linkedin.svg"
+            />
+          </a>
+
+          <a class="cv" href="cv/cv.pdf" download="Lucas-Vieira-CV.pdf"
+            ><svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+            </svg>
+            Baixar CV</a
+          >
+        </div>
       </div>
-      <!-- /Mobile Header -->
+      <div class="reading-progress" aria-hidden="true"></div>
+    </header>
+    <nav class="mobile-dock" aria-label="Navegação rápida">
+      <a href="#perfil"
+        ><svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="8" r="3.5" />
+          <path d="M5 21v-2a7 7 0 0 1 14 0v2" /></svg
+        >Perfil</a
+      >
+      <a href="#resume"
+        ><svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="7" width="18" height="14" rx="2" />
+          <path d="M8 7V4h8v3M3 12q9 5 18 0" /></svg
+        >Experiência</a
+      >
+      <a href="#contato"
+        ><svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 11a9 9 0 0 1-13 8l-5 2 1.5-5A9 9 0 1 1 21 11Z" /></svg
+        >Contato</a
+      >
+      <button
+        class="mobile-menu-trigger"
+        type="button"
+        aria-haspopup="dialog"
+        aria-controls="mobile-navigation"
+        aria-expanded="false"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="2" />
+          <rect x="14" y="3" width="7" height="7" rx="2" />
+          <rect x="3" y="14" width="7" height="7" rx="2" />
+          <rect x="14" y="14" width="7" height="7" rx="2" /></svg
+        >Mais
+      </button>
+    </nav>
+    <dialog id="mobile-navigation" aria-labelledby="navigation-title">
+      <div class="sheet-heading">
+        <span class="sheet-grip" aria-hidden="true"></span>
+        <h2 id="navigation-title">Navegação</h2>
+        <button
+          type="button"
+          class="sheet-close"
+          aria-label="Fechar menu"
+          autofocus
+        >
+          ×
+        </button>
+      </div>
+      <nav class="sheet-links" aria-label="Seções do currículo">
+        <a href="#perfil">Perfil</a>
+        <a href="#resume">Experiência</a>
+        <a href="#formacao">Formação</a>
+        <a href="#qualificacoes">Cursos e certificados</a>
+        <a href="#idiomas">Idiomas</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </dialog>
+    <main>
+      <section class="hero wrap" id="perfil">
+        <div class="intro">
+          <div class="eyebrow"><i></i> Engenharia de software</div>
+          <h1>Lucas Vieira<span class="period">.</span></h1>
+          <p class="lead">Desenvolvedor PHP e Java.</p>
+          <p class="bio">
+            Há mais de 10 anos desenvolvo software, de aplicações web e mobile a
+            microsserviços e integrações entre sistemas.
+          </p>
+          <div class="actions">
+            <a class="primary" href="mailto:lucasvieira717@gmail.com"
+              ><svg class="icon" aria-hidden="true">
+                <use href="assets/icons.svg#envelope"></use>
+              </svg>
+              Entrar em contato</a
+            ><a class="work" href="#resume"
+              >Ver experiência
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons.svg#arrow-down-right"></use></svg
+            ></a>
+          </div>
+          <div class="social">
+            <a
+              class="contact-shortcut"
+              href="https://github.com/LucasVieira2902"
+              aria-label="GitHub"
+              title="GitHub"
+            >
+              <img
+                alt=""
+                width="20"
+                height="20"
+                src="assets/contact-github.svg"
+              />
+            </a>
+            <a
+              class="contact-shortcut contact-named"
+              href="https://wa.me/5547991929014?text=Ol%C3%A1%2C+Lucas%21+Vi+seu+curr%C3%ADculo+e+gostaria+de+conversar+sobre+uma+vaga."
+              aria-label="WhatsApp"
+              title="WhatsApp"
+            >
+              <img
+                alt=""
+                width="20"
+                height="20"
+                src="assets/contact-whatsapp.svg"
+              />WhatsApp
+            </a>
+            <a
+              class="contact-shortcut contact-named"
+              href="https://www.linkedin.com/in/lucasvieira96/"
+              aria-label="LinkedIn"
+              title="LinkedIn"
+            >
+              <img
+                alt=""
+                width="20"
+                height="20"
+                src="assets/contact-linkedin.svg"
+              />LinkedIn
+            </a>
 
-      <!-- Main Content -->
-      <div id="main" class="site-main">
-        <!-- Page changer wrapper -->
-        <div class="pt-wrapper">
-          <!-- Subpages -->
-          <div class="subpages">
-
-            <!-- Home Subpage -->
-            <section class="pt-page" data-id="home">
-              <div class="section-inner start-page-content">
-                <div class="page-header">
-                  <div class="row">
-                    <div class="col-sm-4 col-md-4 col-lg-4">
-                      <div class="photo">
-                        <img src="images/web.png" alt="Lucas Vieira">
-                      </div>
-                    </div>
-
-                    <div class="col-sm-8 col-md-8 col-lg-8">
-                      <div class="title-block">
-                        <h1>Lucas Vieira</h1>
-                        <div class="owl-carousel text-rotation">                                    
-                          <div class="item">
-                            <div class="sp-subtitle">Desenvolvedor Full Stack</div>
-                          </div>
-                          <div class="item">
-                            <div class="sp-subtitle">Desenvolvedor Mobile</div>
-                          </div>
-                          <div class="item">
-                            <div class="sp-subtitle">Cientista da Computação</div>
-                          </div>
-                        </div>
-                      </div>
-
-                      <div class="social-links">
-                        <a href="https://www.github.com/LucasVieira2902" target="_blank"><i class="fa fa-github"></i></a>
-                        <a href="https://www.linkedin.com/in/lucasvieira96" target="_blank"><i class="fa fa-linkedin"></i></a>
-                        <a href="https://www.instagram.com/lucas_vieira1996" target="_blank"><i class="fa fa-instagram"></i></a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="page-content">
-                  <div class="row">
-
-                    <div class="col-sm-6 col-md-6 col-lg-6">
-                      <div class="about-me">
-                        <div class="block-title">
-                          <h3>Quem <span>Sou?</span></h3>
-                        </div>
-                        <p>Olá! Sou desenvolvedor Full Stack a mais de 5 anos no mercado e este
-                          é meu currículo online. Espero que encontre boas informações
-                          aqui.
-                        </p>
-                      </div>
-                      <div class="download-resume">
-                        <a href="cv/cv.pdf" class="btn btn-secondary" target="_blank">Download Currículo</a>
-                      </div>
-                    </div>
-
-                    <div class="col-sm-6 col-md-6 col-lg-6">
-                      <ul class="info-list">
-                        <li><span class="title">Idade</span><span class="value">26</span></li>
-                        <li><span class="title">Nacionalidade</span><span class="value">Brasileiro</span></li>
-                        <li><span class="title">Cidade/Estado</span><span class="value">Penha, SC</span></li>
-                        <li><span class="title">E-mail</span><span class="value">lucasvieira717@gmail.com</span></li>
-                        <li><span class="title">Fone</span><span class="value">47 9 9198-1040</span></li>
-                      </ul>
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-            </section>
-            <!-- End of Home Subpage -->
-
-            <!-- Resume Subpage -->
-            <section class="pt-page" data-id="resume">
-              <div class="section-inner custom-page-content">
-                <div class="page-header color-1">
-                  <h2>Currículo</h2>
-                </div>
-                <div class="page-content">
-
-                  <div class="row">
-                    <div class="col-sm-6 col-md-6 col-lg-6">
-                      <div class="block">
-                        <div class="block-title">
-                          <h3>Educação</h3>
-                        </div>
-
-                        <div class="timeline">
-                          <!-- Education 1 -->
-                          <div class="timeline-item">
-                            <h4 class="item-title">Bacharelado em Ciência da Computação</h4>
-                            <span class="item-period">2015 - 2019</span>
-                            <span class="item-small">Universidade do Vale do Itajaí - UNIVALI</span>
-                            <p class="item-description">Completo</p>
-                          </div>
-                          <!-- / Education 1 -->
-
-                          <!-- Education 2 -->
-                          <div class="timeline-item">
-                            <h4 class="item-title">Ensino Médio</h4>
-                            <span class="item-period">2013</span>
-                            <span class="item-small">EEB Manoel Henrique de Assis</span>
-                            <p class="item-description">Completo</p>
-                          </div>
-                          <!-- / Education 2 -->
-
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="col-sm-6 col-md-6 col-lg-6">
-                      <div class="block">
-                        <div class="block-title">
-                          <h3>Experiência Profissional</h3>
-                        </div>
-
-                        <div class="timeline">
-                          <!-- Experience 1 -->
-                          <div class="timeline-item">
-                            <h4 class="item-title">Desenvolvedor Autônomo</h4>
-                            <span class="item-period">Desde Fevereiro de 2020</span>
-                            <span class="item-small">Web Technology</span><br/>
-                            <a class="btn btn-link" data-toggle="collapse" data-target="#collapseWebTechnology" aria-expanded="true" aria-controls="collapseOne">
-                              Detalhes
-                            </a>
-                            <div class="item-description collapse" id="collapseWebTechnology">
-                              <ul>
-                              
-                                <li>Desenvolvimento de melhorias e novos recursos em sistemas para clientes utilizando JAVA, Laravel, PHP, Flutter e Dart. Realizo o
-                                  levantamento de requisitos com o cliente, auxiliando o cliente e o Analista na criação de regras de negócio, além de sugerir melhorias 
-                                  e o uso de novas tecnologias da empresa.</li>
-                                <li>Desenvolvimento de APIs Rest para consumo de aplicações.</li>
-                                <li>Desenvolvimento de relatórios.</li>
-                                <li>Desenvolvimento de aplicações com orquestração de contêineres Docker.</li>
-                                <li>Testes e deploy das aplicações.</li>
-                                <li>Desenvolvimento de Front-End.</li>
-                                <br/>
-
-                                <li>
-                                  <b>Principais Tecnologias:</b>
-                                    <br/>Java | Spring | JPA
-                                    <br/>Docker | Docker Compose
-                                    <br/>Flutter | Dart | Mobx | Modular
-                                    <br/>Laravel | PHP | MySQL | PostgreSQL
-                                    <br/>Git/GitHub
-                                    <br/>GitScrum
-                                    <br/>Scrum
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                          <!-- / Experience 1 -->
-
-                          <!-- Experience 2 -->
-                          <div class="timeline-item">
-                            <h4 class="item-title">Programador</h4>
-                            <span class="item-period">Mar/2018 - Mar/2021</span>
-                            <span class="item-small">Portonave S/A - Terminais Portuários de Navegantes</span><br/>
-                            <a class="btn btn-link" data-toggle="collapse" data-target="#collapsePortonave" aria-expanded="true" aria-controls="collapseOne">
-                              Detalhes
-                            </a>
-                            <div class="item-description collapse" id="collapsePortonave">
-                              <ul>
-                                <li> Atuador no setor Financeiro - Faturamento e Comercial. </li>
-                                <li>Atuador no setor Operacional - Planejamento Portuário, Documental, Gate, Segurança, RFB e MAPA.</li>
-                              
-                                <li>Desenvolvimento de melhorias e novos recursos no sistema dos setores em que sou responsável utilizando o JAVA, 
-                                levantando requisitos com o cliente, auxiliando o cliente e o Analista na criação de regras de negocio, e sugerindo melhorias 
-                                nos processos da empresa em geral.</li>
-
-                                <li>Desenvolvimento de RPA's e processos responsivos automáticos utilizando JAVA e ferramentas.</li>
-                                <li>Desenvolvimento de relatórios diversos em SQL, para todas as áreas em que atuava como responsável.</li>
-                                <li>Desenvolvimento de melhorias, scripts e automações para ferramenta JIRA.</li>
-                              
-                                <li>Atuava como N2 na cadeia de sustentação, repassando atividades, dando auxilio e instrução ao N1, bem como na criação de documentos, 
-                                visando melhorias dos processos interno do dia a dia no TI.</li>
-                                <br/>
-                                <li>
-                                  <b>Principais Tecnologias:</b>
-                                    <br/>Java | Spring | JPA
-                                    <br/>Microsoft SQL SERVER 2019 - T-SQL
-                                    <br/>Automate BPA
-                                    <br/>Selenium
-                                    <br/>Git/GitHub
-                                    <br/>TortoiseSVN
-                                    <br/>JIRA
-                                    <br/>Scrum
-                                </li>
-                              </ul>
-                            </div>
-                          </div>
-                          <!-- / Experience 2 -->
-
-                          <!-- Experience 3 -->
-                          <div class="timeline-item">
-                            <h4 class="item-title">Estagiário de TI</h4>
-                            <span class="item-period">Jul/2017 - Fev/2018</span>
-                            <span class="item-small">Fibrafort Boats</span><br/>
-                            <a class="btn btn-link" data-toggle="collapse" data-target="#collapseFibrafort" aria-expanded="true" aria-controls="collapseOne">
-                              Detalhes
-                            </a>
-                            <div class="item-description collapse" id="collapseFibrafort">
-                              <ul>
-                                <li>Responsável pela sustentação e melhorias dos equipamentos de TI da empresa, gerenciamento de redes, firewall e custos do setor.</li>
-                                <li>Início do desenvolvimento de nova ferramenta de service desk.</li>
-                                <li>Gerente de projeto de implantação da nova infraestrutura de Internet para empresa.</li>
-                                <li>Sustentador de softwares de terceiros.</li>
-                                <li>Gerente de projeto para mapeamento da infraestrutura de redes e telefonia.</li>
-                              </ul>
-                            </div>
-                          </div>
-                          <!-- / Experience 3 -->
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="row">
-                    <div class="col-sm-6 col-md-6 col-lg-6">
-                      <div class="block">
-                        <div class="block-title">
-                          <h3>Idiomas</h3>
-                        </div>
-
-                        <div class="timeline">
-                          <!-- Idioma 1 -->
-                          <div class="timeline-item">
-                            <h4 class="item-title">Português</h4>
-                            <span class="item-period">Nativo</span>
-                            <p class="item-description">Leitura, escrita e conversação nativas.</p>
-                          </div>
-                          <!-- / Idioma 1 -->
-
-                          <!-- Idioma 2 -->
-                          <div class="timeline-item">
-                            <h4 class="item-title">Inglês</h4>
-                            <span class="item-period">Intermediário</span>
-                            <p class="item-description">Boa leitura, escrita básica e conversação intermediária.</p>
-                          </div>
-                          <!-- / Idioma 2 -->
-                        </div>
-                      </div>
-                    </div>
-
-                    <div class="col-sm-6 col-md-6 col-lg-6">
-                      <div class="block">
-                        <div class="block-title">
-                          <h3>Coding <span>Skills</span></h3>
-                        </div>
-
-                        <div class="skills-info">
-                          <h4>SQL</h4>                               
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-8"></div>
-                          </div>
-
-                          <h4>Java</h4>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-6"></div>
-                          </div>
-
-                          <h4>Laravel</h4>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-8"></div>
-                          </div> 
-
-                          <h4>Flutter</h4>
-                          <div class="skill-container">
-                            <div class="skill-percentage skill-6"></div>
-                          </div> 
-                        </div>
-                        
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Download Resume Button -->
-                  <div class="row">
-                    <div class="col-sm-12 col-md-12 col-lg-12">
-                      <div class="block">
-                        <div class="center download-resume">
-                          <a href="cv/cv.pdf" class="btn btn-secondary" target="_blank">Download Currículo</a>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                  <!-- End of Download Resume Button -->
-
-                </div>
-              </div>
-            </section>
-            <!-- End of Resume Subpage -->
+            <span></span
+            ><small
+              ><svg class="icon" aria-hidden="true">
+                <use href="assets/icons.svg#geo-alt"></use>
+              </svg>
+              Navegantes, SC</small
+            >
           </div>
         </div>
-        <!-- /Page changer wrapper -->
+        <figure class="portrait">
+          <img
+            class="portrait-photo"
+            src="images/lucas-vieira.webp"
+            alt="Retrato de Lucas Vieira"
+            width="1254"
+            height="1254"
+          />
+          <figcaption>
+            <span class="code">&lt;/&gt;</span
+            ><span>Lucas Vieira<small>Software Engineer</small></span>
+          </figcaption>
+        </figure>
+      </section>
+      <section class="strip" aria-label="Tecnologias e ferramentas">
+        <div
+          class="tech-window"
+          tabindex="0"
+          role="region"
+          aria-label="Lista de tecnologias, com rolagem horizontal"
+        >
+          <ul class="tech">
+            <li>
+              <img
+                src="assets/tools/php.svg"
+                alt=""
+                width="24"
+                height="24"
+              />PHP
+            </li>
+            <li>
+              <img
+                src="assets/tools/java.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Java
+            </li>
+            <li>
+              <img
+                src="assets/tools/laravel.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Laravel
+            </li>
+            <li>
+              <img
+                src="assets/tools/flutter.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Flutter
+            </li>
+            <li>
+              <img
+                src="assets/tools/apachekafka.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Apache Kafka
+            </li>
+            <li>
+              <img
+                src="assets/tools/googlecloudspanner.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Cloud Spanner
+            </li>
+            <li>
+              <img
+                src="assets/tools/javascript.svg"
+                alt=""
+                width="24"
+                height="24"
+              />JavaScript
+            </li>
+            <li>
+              <img
+                src="assets/tools/dart.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Dart
+            </li>
+            <li>
+              <img
+                src="assets/tools/cplusplus.svg"
+                alt=""
+                width="24"
+                height="24"
+              />C++
+            </li>
+            <li>
+              <img src="assets/tools/rust.svg" alt="" width="24" height="24" />
+              Rust <small>Em aprendizado</small>
+            </li>
+            <li>
+              <img src="assets/tools/go.svg" alt="" width="24" height="24" />
+              Go (Golang) <small>Em aprendizado</small>
+            </li>
+            <li>
+              <img
+                src="assets/tools/spring.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Spring
+            </li>
+            <li>
+              <img
+                src="assets/tools/springboot.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Spring Boot
+            </li>
+            <li>
+              <img
+                src="assets/tools/spring.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Spring WebFlux
+            </li>
+            <li>
+              <img
+                src="assets/tools/java.svg"
+                alt=""
+                width="24"
+                height="24"
+              />JPA
+            </li>
+            <li>
+              <img
+                src="assets/tools/java.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Swing
+            </li>
+            <li>
+              <img
+                src="assets/tools/java.svg"
+                alt=""
+                width="24"
+                height="24"
+              />JavaFX
+            </li>
+            <li>
+              <img
+                src="assets/tools/angular.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Angular
+            </li>
+            <li>
+              <img
+                src="assets/tools/bootstrap.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Bootstrap
+            </li>
+            <li>
+              <img
+                src="assets/tools/tailwindcss.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Tailwind CSS
+            </li>
+            <li>
+              <img
+                src="assets/tools/alpinedotjs.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Alpine.js
+            </li>
+            <li>
+              <img
+                src="assets/tools/livewire.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Livewire
+            </li>
+            <li>
+              <img
+                src="assets/tools/laravel.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Laravel Jetstream
+            </li>
+            <li>
+              <img
+                src="assets/tools/filament.svg"
+                alt=""
+                width="24"
+                height="24"
+              />FilamentPHP
+            </li>
+            <li>
+              <img
+                src="assets/tools/graphql.svg"
+                alt=""
+                width="24"
+                height="24"
+              />GraphQL
+            </li>
+            <li>
+              <img
+                src="assets/tools/code-slash.svg"
+                alt=""
+                width="24"
+                height="24"
+              />APIs REST
+            </li>
+            <li>
+              <img
+                src="assets/tools/mobx.svg"
+                alt=""
+                width="24"
+                height="24"
+              />MobX
+            </li>
+            <li>
+              <img
+                src="assets/tools/flutter.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Flutter Modular
+            </li>
+            <li>
+              <img
+                src="assets/tools/dart.svg"
+                alt=""
+                width="24"
+                height="24"
+              />GetIt
+            </li>
+            <li>
+              <img
+                src="assets/tools/bloc.png"
+                alt=""
+                width="24"
+                height="24"
+              />BLoC
+            </li>
+            <li>
+              <img
+                src="assets/tools/flutter.svg"
+                alt=""
+                width="24"
+                height="24"
+              />ChangeNotifier
+            </li>
+            <li>
+              <img
+                src="assets/tools/mysql.svg"
+                alt=""
+                width="24"
+                height="24"
+              />MySQL
+            </li>
+            <li>
+              <img
+                src="assets/tools/postgresql.svg"
+                alt=""
+                width="24"
+                height="24"
+              />PostgreSQL
+            </li>
+            <li>
+              <img
+                src="assets/tools/sqlite.svg"
+                alt=""
+                width="24"
+                height="24"
+              />SQLite
+            </li>
+            <li>
+              <img
+                src="assets/tools/redis.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Redis
+            </li>
+            <li>
+              <img
+                src="assets/tools/microsoftsqlserver.svg"
+                alt=""
+                width="24"
+                height="24"
+              />SQL Server
+            </li>
+            <li>
+              <img
+                src="assets/tools/microsoftsqlserver.svg"
+                alt=""
+                width="24"
+                height="24"
+              />T-SQL
+            </li>
+            <li>
+              <img
+                src="assets/tools/oracle.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Oracle Database
+            </li>
+            <li>
+              <img
+                src="assets/tools/rabbitmq.svg"
+                alt=""
+                width="24"
+                height="24"
+              />RabbitMQ
+            </li>
+            <li>
+              <img
+                src="assets/tools/camel.png"
+                alt=""
+                width="24"
+                height="24"
+              />Apache Camel
+            </li>
+            <li>
+              <img
+                src="assets/tools/docker.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Docker
+            </li>
+            <li>
+              <img
+                src="assets/tools/docker.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Docker Compose
+            </li>
+            <li>
+              <img
+                src="assets/tools/git.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Git
+            </li>
+            <li>
+              <img
+                src="assets/tools/github.svg"
+                alt=""
+                width="24"
+                height="24"
+              />GitHub
+            </li>
+            <li>
+              <img
+                src="assets/tools/githubactions.svg"
+                alt=""
+                width="24"
+                height="24"
+              />GitHub Actions
+            </li>
+            <li>
+              <img
+                src="assets/tools/sonarqubeserver.svg"
+                alt=""
+                width="24"
+                height="24"
+              />SonarQube
+            </li>
+            <li>
+              <img
+                src="assets/tools/spinnaker.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Spinnaker
+            </li>
+            <li>
+              <img
+                src="assets/tools/jenkins.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Jenkins
+            </li>
+            <li>
+              <img
+                src="assets/tools/selenium.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Selenium
+            </li>
+            <li>
+              <img
+                src="assets/tools/layers.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Automate BPA
+            </li>
+            <li>
+              <img
+                src="assets/tools/subversion.svg"
+                alt=""
+                width="24"
+                height="24"
+              />TortoiseSVN
+            </li>
+            <li>
+              <img
+                src="assets/tools/jira.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Jira
+            </li>
+            <li>
+              <img
+                src="assets/tools/layers.svg"
+                alt=""
+                width="24"
+                height="24"
+              />Scrum
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="wrap section" id="resume">
+        <div class="eyebrow"><i></i> Trajetória profissional</div>
+        <h2>Experiência<span>.</span></h2>
+        <article class="job">
+          <div class="dates">
+            Fev 2020 — atual<small>Navegantes, SC · Remoto</small>
+          </div>
+          <div>
+            <div class="company-heading">
+              <img class="company-logo" src="assets/companies/web-technology.jpg" alt="" width="52" height="52" loading="lazy">
+              <div>
+                <h3>Web Technology</h3>
+                <strong>Engenheiro de software · Autônomo</strong>
+              </div>
+            </div>
+            <p>
+              Desenvolvo sistemas web com Laravel e aplicativos com Flutter.
+              Trabalho com clientes e analistas na definição das regras de
+              negócio e acompanho as entregas das APIs REST, dos testes à
+              implantação. Crio relatórios e interfaces com Livewire e Filament.
+            </p>
+            <ul class="tags">
+              <li>Laravel</li>
+              <li>PHP</li>
+              <li>Flutter</li>
+              <li>Dart</li>
+              <li>Docker</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="dates">
+            Mai 2026 — Dez 2026<small>Brasil · Remoto</small>
+          </div>
+          <div>
+            <div class="company-heading">
+              <img class="company-logo" src="assets/companies/datum.jpg" alt="" width="52" height="52" loading="lazy">
+              <div>
+                <h3>Datum</h3>
+                <strong>Desenvolvedor back-end sênior</strong>
+              </div>
+            </div>
+            <p>
+              Desenvolvi microsserviços para a gestão de contas de pessoas
+              físicas no Banco BV. Usei Spring WebFlux para programação reativa,
+              Kafka para comunicação assíncrona e Spanner e MySQL para
+              persistência. Trabalhei nas entregas contínuas com GitHub Actions,
+              Jenkins e Spinnaker.
+            </p>
+            <ul class="tags">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Apache Kafka</li>
+              <li>Spanner</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="dates">
+            Jun 2022 — Abr 2026<small>Blumenau, SC · Remoto</small>
+          </div>
+          <div>
+            <div class="company-heading">
+              <img class="company-logo" src="assets/companies/philips.jpg" alt="" width="52" height="52" loading="lazy">
+              <div>
+                <h3>Philips</h3>
+                <strong>Analista de desenvolvimento de software</strong>
+              </div>
+            </div>
+            <p>
+              No sistema TIE, integrei software, equipamentos médicos e serviços
+              de terceiros. Criei componentes Apache Camel usados pela equipe da Philips e por
+              parceiros. Também trabalhei na
+              segurança, nas APIs e na orquestração de contêineres.
+            </p>
+            <ul class="tags">
+              <li>Java</li>
+              <li>RabbitMQ</li>
+              <li>Apache Camel</li>
+            </ul>
+          </div>
+        </article>
+        <details>
+          <summary>
+            Experiências anteriores <span aria-hidden="true">+</span>
+          </summary>
+          <article class="job">
+            <div class="dates">
+              Mar 2018 — Fev 2021<small>Navegantes, SC · Presencial</small>
+            </div>
+            <div>
+              <div class="company-heading">
+                <img class="company-logo" src="assets/companies/portonave.jpg" alt="" width="52" height="52" loading="lazy">
+                <div>
+                  <h3>Portonave</h3>
+                  <strong>Programador de TI</strong>
+                </div>
+              </div>
+              <p>
+                Desenvolvi sistemas Java, relatórios SQL e automações para
+                faturamento, planejamento portuário e controle de acesso ao terminal. Também personalizei o Jira e
+                atuei no suporte de segundo nível.
+              </p>
+              <ul class="tags">
+                <li>Java</li>
+                <li>Spring</li>
+                <li>SQL Server</li>
+                <li>Selenium</li>
+                <li>Jira</li>
+              </ul>
+            </div>
+          </article>
+          <article class="job">
+            <div class="dates">
+              Jul 2017 — Fev 2018<small>Itajaí e região, SC · Presencial</small>
+            </div>
+            <div>
+              <div class="company-heading">
+                <img class="company-logo" src="assets/companies/fibrafort.jpg" alt="" width="52" height="52" loading="lazy">
+                <div>
+                  <h3>Fibrafort Boats</h3>
+                  <strong>Estagiário de TI</strong>
+                </div>
+              </div>
+              <p>
+                Atuei no suporte de equipamentos, redes e firewall. Iniciei uma
+                ferramenta de service desk e gerenciei projetos de
+                infraestrutura de internet e telefonia.
+              </p>
+            </div>
+          </article>
+          <article class="job">
+            <div class="dates">
+              Mar 2014 — Dez 2016<small>Penha, SC · Presencial</small>
+            </div>
+            <div>
+              <div class="company-heading">
+                <img class="company-logo" src="assets/companies/itacorda.jpg" alt="" width="52" height="52" loading="lazy">
+                <div>
+                  <h3>Itacorda</h3>
+                  <strong>Assistente financeiro</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="job">
+            <div class="dates">
+              Dez 2013 — Mar 2014<small>Penha, SC · Presencial</small>
+            </div>
+            <div>
+              <div class="company-heading">
+                <img class="company-logo" src="assets/companies/elohim.png" alt="" width="52" height="52" loading="lazy">
+                <div>
+                  <h3>Elohim Informática Toners e Cartuchos</h3>
+                  <strong>Técnico de suporte de TI</strong>
+                </div>
+              </div>
+              <p>
+                Prestei suporte a usuários e trabalhei com manutenção de
+                computadores, help desk, gestão e supervisão de projetos.
+              </p>
+            </div>
+          </article>
+          <article class="job">
+            <div class="dates">
+              Mai 2012 — Abr 2013<small>Penha, SC · Presencial</small>
+            </div>
+            <div>
+              <div class="company-heading">
+                <img class="company-logo" src="assets/companies/biscoitos-luna.jpg" alt="" width="52" height="52" loading="lazy">
+                <div>
+                  <h3>Biscoitos Lunã</h3>
+                  <strong>Auxiliar de produção</strong>
+                </div>
+              </div>
+            </div>
+          </article>
+        </details>
+      </section>
+      <section class="wrap section" id="formacao">
+        <h2>Formação<span>.</span></h2>
+        <article class="job">
+          <div class="dates">Mai 2025 — Jun 2026</div>
+          <div>
+            <h3>Pós-graduação em Ciência de Dados</h3>
+            <p><b>GRAN</b> · Concluída</p>
+          </div>
+        </article>
+        <article class="job">
+          <div class="dates">Jun 2025 — Jun 2026</div>
+          <div>
+            <h3>Pós-graduação em Direito Digital e Proteção de Dados</h3>
+            <p><b>GRAN</b> · Concluída</p>
+            <ul class="tags" aria-label="Competência">
+              <li>LGPD</li>
+            </ul>
+          </div>
+        </article>
+        <article class="job">
+          <div class="dates">2015 — 2019</div>
+          <div>
+            <h3>Bacharelado em Ciência da Computação</h3>
+            <p>Universidade do Vale do Itajaí</p>
+          </div>
+        </article>
+        <article class="job">
+          <div class="dates">2007 — 2013</div>
+          <div>
+            <h3>Ensino fundamental e médio</h3>
+            <p>E.E.B. Manoel Henrique de Assis</p>
+          </div>
+        </article>
+      </section>
+      <section
+        class="wrap section certifications"
+        id="qualificacoes"
+        aria-labelledby="cert-heading"
+      >
+        <h2 id="cert-heading">Cursos e certificados<span>.</span></h2>
+        <p class="cert-intro">
+          30 cursos concluídos em 6 instituições entre 2017 e 2024.
+        </p>
+        <details class="cert-year" open>
+          <summary><b>2024</b> <small>1 curso</small></summary>
+          <ul>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Udemy · <time datetime="2024-08">ago 2024</time>
+                </p>
+                <h3>Learn Apache Camel Framework with Spring Boot</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>UC-41d4226d-6340-4455-9c38-72326e90cd94</code></small
+                >
+              </div>
+              <a
+                href="https://www.udemy.com/certificate/UC-41d4226d-6340-4455-9c38-72326e90cd94/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Learn Apache Camel Framework with Spring Boot"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+          </ul>
+        </details>
+        <details class="cert-year" open>
+          <summary><b>2023</b> <small>2 cursos</small></summary>
+          <ul>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Beer and Code · <time datetime="2023-09">set 2023</time>
+                </p>
+                <h3>
+                  Open Laravel Week - Integração com gateway de pagamentos
+                </h3>
+                <p class="cert-skills">Livewire, Laravel</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>28c44483cfb9ec9174d47a7a5e10f415</code></small
+                >
+              </div>
+              <a
+                href="https://gerarcertificado.com.br/validar/?cert=28c44483cfb9ec9174d47a7a5e10f415"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Open Laravel Week - Integração com gateway de pagamentos"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Udemy · <time datetime="2023-07">jul 2023</time>
+                </p>
+                <h3>
+                  Aprenda Golang do Zero! Desenvolva uma APLICAÇÃO COMPLETA!
+                </h3>
+                <p class="cert-skills">Go</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>UC-a5e3c68b-4277-4f8e-ba1f-d4f979f9dc5b</code></small
+                >
+              </div>
+              <a
+                href="https://www.udemy.com/certificate/UC-a5e3c68b-4277-4f8e-ba1f-d4f979f9dc5b/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Aprenda Golang do Zero! Desenvolva uma APLICAÇÃO COMPLETA!"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+          </ul>
+        </details>
+        <details class="cert-year">
+          <summary><b>2022</b> <small>3 cursos</small></summary>
+          <ul>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Flutterando · <time datetime="2022-09">set 2022</time>
+                </p>
+                <h3>Flutter Iniciante - Masterclass (Turma 4)</h3>
+                <p class="cert-skills">Flutter</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>de70fe05-c9f3-4b7d-94a9-66474e8cc5a3</code></small
+                >
+              </div>
+              <a
+                href="https://masterclass.flutterando.com.br/api/public/certificates/de70fe05-c9f3-4b7d-94a9-66474e8cc5a3/share"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Flutter Iniciante - Masterclass (Turma 4)"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Udemy · <time datetime="2022-03">mar 2022</time>
+                </p>
+                <h3>Git e Github Essencial para o Desenvolvedor</h3>
+                <p class="cert-skills">Git, GitHub</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>UC-2dfeb856-2581-4cf2-b89e-ce5201b7eb52</code></small
+                >
+              </div>
+              <a
+                href="https://www.udemy.com/certificate/UC-2dfeb856-2581-4cf2-b89e-ce5201b7eb52/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Git e Github Essencial para o Desenvolvedor"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Flutterando · <time datetime="2022-02">fev 2022</time>
+                </p>
+                <h3>Lógica de programação com Dart</h3>
+                <p class="cert-skills">Dart</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>e141c9c5-0b60-4e0e-96f1-e31d433e2a09</code></small
+                >
+              </div>
+              <a
+                href="https://masterclass.flutterando.com.br/api/public/certificates/ba84d63f-c0ec-480c-8277-053c44fdc2ce/share"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Lógica de programação com Dart"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+          </ul>
+        </details>
+        <details class="cert-year">
+          <summary><b>2021</b> <small>2 cursos</small></summary>
+          <ul>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Udemy · <time datetime="2021-04">abr 2021</time>
+                </p>
+                <h3>Sistemas com Laravel 8 e Mysql</h3>
+                <p class="cert-skills">MySQL, Laravel</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>UC-3a3b5beb-aa27-4324-b3e5-464000e6a263</code></small
+                >
+              </div>
+              <a
+                href="https://www.udemy.com/certificate/UC-3a3b5beb-aa27-4324-b3e5-464000e6a263/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Sistemas com Laravel 8 e Mysql"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Udemy · <time datetime="2021-04">abr 2021</time>
+                </p>
+                <h3>
+                  Responsividade no Flutter | Mobile, Tablet, Web e Desktop
+                </h3>
+                <p class="cert-skills">Flutter</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>UC-c4cb9868-f500-4857-aa8c-0365f2dcfce9</code></small
+                >
+              </div>
+              <a
+                href="https://www.udemy.com/certificate/UC-c4cb9868-f500-4857-aa8c-0365f2dcfce9/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Responsividade no Flutter | Mobile, Tablet, Web e Desktop"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+          </ul>
+        </details>
+        <details class="cert-year">
+          <summary><b>2020</b> <small>6 cursos</small></summary>
+          <ul>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Udemy · <time datetime="2020-12">dez 2020</time>
+                </p>
+                <h3>Java - Programação Orientada a Objetos</h3>
+                <p class="cert-skills">POO, Java</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>UC-08bc0fe4-633c-4d4a-a969-648ca18a9f9c</code></small
+                >
+              </div>
+              <a
+                href="https://www.udemy.com/certificate/UC-08bc0fe4-633c-4d4a-a969-648ca18a9f9c/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Java - Programação Orientada a Objetos"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Universidade do Vale do Itajaí ·
+                  <time datetime="2020-08">ago 2020</time>
+                </p>
+                <h3>Computação Forense</h3>
+                <p class="cert-skills">Computação forense</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>42765.AA486.63BF6.44A1F.65EE6.E5E05-AD</code></small
+                >
+              </div>
+              <a
+                href="http://univali.br/elis"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Validar na Univali — Computação Forense"
+                >Validar na Univali <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Cod3r · <time datetime="2020-06">jun 2020</time>
+                </p>
+                <h3>Angular 9 - Essencial</h3>
+                <p class="cert-skills">Angular 9</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>003676fb-d558-440a-8a51-adae7d52ef67</code></small
+                >
+              </div>
+              <a
+                href="https://www.credential.net/003676fb-d558-440a-8a51-adae7d52ef67"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Angular 9 - Essencial"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Udemy · <time datetime="2020-06">jun 2020</time>
+                </p>
+                <h3>API GraphQL com SpringBoot</h3>
+                <p class="cert-skills">GraphQL, Spring Boot</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>UC-2bccd2ed-7080-4809-899a-ec7e391653b6</code></small
+                >
+              </div>
+              <a
+                href="https://www.udemy.com/certificate/UC-2bccd2ed-7080-4809-899a-ec7e391653b6/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — API GraphQL com SpringBoot"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Udemy · <time datetime="2020-05">mai 2020</time>
+                </p>
+                <h3>Docker: Ferramenta essencial para Desenvolvedores</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>UC-38166483-ea05-4195-909c-ed0e0669ff5a</code></small
+                >
+              </div>
+              <a
+                href="https://www.udemy.com/certificate/UC-38166483-ea05-4195-909c-ed0e0669ff5a/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Docker: Ferramenta essencial para Desenvolvedores"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Udemy · <time datetime="2020-04">abr 2020</time>
+                </p>
+                <h3>Flutter - Aprendendo tudo sobre Design</h3>
+                <p class="cert-skills">Flutter</p>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>UC-7d2d48a5-72a9-4c65-8a3e-35c33ab541f3</code></small
+                >
+              </div>
+              <a
+                href="https://www.udemy.com/certificate/UC-7d2d48a5-72a9-4c65-8a3e-35c33ab541f3/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Flutter - Aprendendo tudo sobre Design"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+          </ul>
+        </details>
+        <details class="cert-year">
+          <summary><b>2019</b> <small>5 cursos</small></summary>
+          <ul>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2019-05">mai 2019</time>
+                </p>
+                <h3>After Effects: animando lower third</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>0206992e-4b1a-4ce7-b500-2624a539e3e0</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/0206992e-4b1a-4ce7-b500-2624a539e3e0"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — After Effects: animando lower third"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2019-05">mai 2019</time>
+                </p>
+                <h3>Selenium: sua webapp testada de ponta a ponta em Java</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>6921ebec-180a-4a56-9fb7-4d1eccea41a3</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/6921ebec-180a-4a56-9fb7-4d1eccea41a3"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Selenium: sua webapp testada de ponta a ponta em Java"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2019-01">jan 2019</time>
+                </p>
+                <h3>HTTP: entendendo a web por baixo dos panos</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>aca46064-ee19-4fdb-94dd-66ee4b1e88cc</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/aca46064-ee19-4fdb-94dd-66ee4b1e88cc"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — HTTP: entendendo a web por baixo dos panos"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2019-01">jan 2019</time>
+                </p>
+                <h3>PHP e MySQL I: fundamentos para criar um sistema na web</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>06460c49-22ab-485e-90f6-d1c81957f6ab</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/06460c49-22ab-485e-90f6-d1c81957f6ab"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — PHP e MySQL I: fundamentos para criar um sistema na web"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2019-01">jan 2019</time>
+                </p>
+                <h3>PHP e MySQL II: cookies, sessões e mais recursos</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>e3d779b8-08e7-4e0e-9ee3-517239efd3da</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/e3d779b8-08e7-4e0e-9ee3-517239efd3da"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — PHP e MySQL II: cookies, sessões e mais recursos"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+          </ul>
+        </details>
+        <details class="cert-year">
+          <summary><b>2018</b> <small>10 cursos</small></summary>
+          <ul>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2018-08">ago 2018</time>
+                </p>
+                <h3>
+                  Certificação ITIL Foundation 1: Introdução ao gerenciamento de
+                  TI
+                </h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>3a202077-7c4d-4ac5-abec-5cda9a66d7e4</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/3a202077-7c4d-4ac5-abec-5cda9a66d7e4"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Certificação ITIL Foundation 1: Introdução ao gerenciamento de TI"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2018-07">jul 2018</time>
+                </p>
+                <h3>Java parte 2: introdução à orientação a objetos</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>2a58c42a-6fef-4052-bf95-4b97b99ccb9a</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/2a58c42a-6fef-4052-bf95-4b97b99ccb9a"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Java parte 2: introdução à orientação a objetos"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2018-07">jul 2018</time>
+                </p>
+                <h3>Java parte 3: entendendo herança e interface</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>74e4aabc-a705-4554-bc00-18d0c457f699</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/74e4aabc-a705-4554-bc00-18d0c457f699"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Java parte 3: entendendo herança e interface"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2018-07">jul 2018</time>
+                </p>
+                <h3>Java parte 4: entendendo exceções</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>3a1a3411-be31-417a-9ac6-c54e1617c700</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/3a1a3411-be31-417a-9ac6-c54e1617c700"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Java parte 4: entendendo exceções"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2018-07">jul 2018</time>
+                </p>
+                <h3>Java parte 5: pacotes e java.lang</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>a563216a-b6ee-4aea-bbbf-f0c2b1da62da</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/a563216a-b6ee-4aea-bbbf-f0c2b1da62da"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Java parte 5: pacotes e java.lang"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2018-07">jul 2018</time>
+                </p>
+                <h3>Java parte 6: conhecendo o java.util</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>ea16116a-b57e-4f8c-8cc2-8bee179d0a11</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/ea16116a-b57e-4f8c-8cc2-8bee179d0a11"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Java parte 6: conhecendo o java.util"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2018-07">jul 2018</time>
+                </p>
+                <h3>Java parte 7: trabalhando com java.io</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>7fe7de71-ce6f-4f41-b974-769623876d28</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/7fe7de71-ce6f-4f41-b974-769623876d28"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Java parte 7: trabalhando com java.io"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2018-06">jun 2018</time>
+                </p>
+                <h3>Redes parte 1: introdução, conceitos e prática</h3>
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/56e5019f-a755-4b30-b458-4a7ffacde903"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Redes parte 1: introdução, conceitos e prática"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2018-06">jun 2018</time>
+                </p>
+                <h3>
+                  Redes parte 2: montando um projeto do cliente até o provedor
+                  de serviços
+                </h3>
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/50d50131-125a-4fa9-8164-7be310e85373"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Redes parte 2: montando um projeto do cliente até o provedor de serviços"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Alura · <time datetime="2018-05">mai 2018</time>
+                </p>
+                <h3>Java parte 1: primeiros passos</h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>dfbc2d48-1ec1-43f1-b7cb-4083a9d2f083</code></small
+                >
+              </div>
+              <a
+                href="https://cursos.alura.com.br/certificate/dfbc2d48-1ec1-43f1-b7cb-4083a9d2f083"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Ver certificado — Java parte 1: primeiros passos"
+                >Ver certificado <span aria-hidden="true">↗</span></a
+              >
+            </li>
+          </ul>
+        </details>
+        <details class="cert-year">
+          <summary><b>2017</b> <small>1 curso</small></summary>
+          <ul>
+            <li>
+              <div>
+                <p class="cert-meta">
+                  Universidade do Vale do Itajaí ·
+                  <time datetime="2017-07">jul 2017</time>
+                </p>
+                <h3>
+                  Introdução à programação web em PHP com Symfony Framework
+                </h3>
+                <small class="cert-id"
+                  >ID da credencial
+                  <code>26F48.0B7E2.F8003.F74DE.3D8D2.BB4B7-A3</code></small
+                >
+              </div>
+              <a
+                href="http://univali.br/elis"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Validar na Univali — Introdução à programação web em PHP com Symfony Framework"
+                >Validar na Univali <span aria-hidden="true">↗</span></a
+              >
+            </li>
+          </ul>
+        </details>
+      </section>
+      <section class="wrap more" id="idiomas">
+        <div>
+          <h2>Idiomas<span>.</span></h2>
+          <p>Português · Nativo ou bilíngue</p>
+          <p>Inglês · Proficiência profissional limitada</p>
+        </div>
+      </section>
+    </main>
+    <footer id="contato">
+      <div class="wrap">
+        <b>Lucas Vieira<span>.</span></b>
+        <div class="footer-networks">
+          <a
+            class="contact-shortcut contact-named"
+            href="https://wa.me/5547991929014?text=Ol%C3%A1%2C+Lucas%21+Vi+seu+curr%C3%ADculo+e+gostaria+de+conversar+sobre+uma+vaga."
+            aria-label="WhatsApp"
+            title="WhatsApp"
+          >
+            <img
+              alt=""
+              width="20"
+              height="20"
+              src="assets/contact-whatsapp.svg"
+            />WhatsApp</a>
+          <a
+            class="contact-shortcut contact-named"
+            href="https://www.linkedin.com/in/lucasvieira96/"
+            aria-label="LinkedIn"
+            title="LinkedIn"
+          >
+            <img
+              alt=""
+              width="20"
+              height="20"
+              src="assets/contact-linkedin.svg"
+            />LinkedIn
+          </a>
+        </div>
+        <a href="mailto:lucasvieira717@gmail.com">lucasvieira717@gmail.com</a
+        ><a href="tel:+5547991929014">+55 (47) 9 9192-9014</a
+        ><a href="#home">Voltar ao topo ↑</a>
       </div>
-      <!-- /Main Content -->
-    </div>
-    <footer>
-      <div class="copyrights">&copy; Lucas Vieira</div>
     </footer>
-    <script type="text/javascript" src="js/bootstrap.min.js"></script>
-    <script type="text/javascript" src="js/pages-switcher.js"></script>
-    <script type="text/javascript" src="js/imagesloaded.pkgd.min.js"></script>
-    <script type="text/javascript" src="js/validator.js"></script>
-    <script type="text/javascript" src="js/jquery.shuffle.min.js"></script>
-    <script type="text/javascript" src="js/masonry.pkgd.min.js"></script>
-    <script type="text/javascript" src="js/owl.carousel.min.js"></script>
-    <script type="text/javascript" src="js/jquery.magnific-popup.min.js"></script>
-    <script type="text/javascript" src="js/jquery.hoverdir.js"></script>
-    <!-- <script type="text/javascript" src="js/jquery.googlemap.js"></script> -->
-    <script type="text/javascript" src="js/main.js"></script>
   </body>
 </html>
