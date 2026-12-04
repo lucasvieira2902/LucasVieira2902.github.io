@@ -738,6 +738,21 @@ footer .wrap {
   font-size: 1.6rem;
   cursor: pointer;
 }
+.sheet-language {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+  border-top: 1px solid var(--line);
+  padding-top: 0.5rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.sheet-language .language-switch {
+  margin: 0;
+  gap: 0.35rem;
+}
 .sheet-links {
   display: grid;
   gap: 0;

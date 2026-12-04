@@ -137,7 +137,12 @@ function setupMobileMenu() {
     close();
   });
   sheet.addEventListener("click", (event) => {
-    const link = event.target.closest("a");
+    if (event.target.closest('.language-switch a[aria-current="page"]')) {
+      event.preventDefault();
+      close();
+      return;
+    }
+    const link = event.target.closest(".sheet-links a");
     if (link) {
       event.preventDefault();
       close(link.hash);
