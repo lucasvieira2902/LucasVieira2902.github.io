@@ -8,6 +8,8 @@
     />
     <title>Lucas Vieira | Currículo</title>
     <meta name="description" content="Desenvolvedor PHP e Java com mais de 10 anos de experiência. Conheça os projetos, as tecnologias e a trajetória de Lucas Vieira em desenvolvimento web e mobile." />
+    <link rel="alternate" hreflang="pt-BR" href="https://lucasvieira2902.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://lucasvieira2902.github.io/en.html" />
     <link rel="canonical" href="https://lucasvieira2902.github.io/" />
 
     <meta property="og:type" content="website" />
@@ -166,7 +168,15 @@
             />
           </a>
 
-          <a class="cv" href="cv/cv.pdf" download="Lucas-Vieira-CV.pdf"
+          <div class="language-switch" role="group" aria-label="Idioma do currículo">
+            <a href="index.html" lang="pt-BR" hreflang="pt-BR" aria-label="Português" aria-current="page">
+              <img src="assets/flag-br.png" alt="" width="20" height="14" />PT
+            </a>
+            <a href="en.html" lang="en" hreflang="en" aria-label="English">
+              <img src="assets/flag-us.png" alt="" width="20" height="11" />EN
+            </a>
+          </div>
+          <a class="cv" href="cv/cv.pdf" download="Lucas-Vieira-CV.pdf" aria-label="Baixar currículo em PDF"
             ><svg
               width="18"
               height="18"
@@ -207,6 +217,8 @@
       <button
         class="mobile-menu-trigger"
         type="button"
+        data-more-label="Mais seções"
+        data-current-label="Mais, seção atual"
         aria-haspopup="dialog"
         aria-controls="mobile-navigation"
         aria-expanded="false"
@@ -244,6 +256,14 @@
     <main>
       <section class="hero wrap" id="perfil">
         <div class="intro">
+          <div class="language-switch" role="group" aria-label="Idioma do currículo">
+            <a href="index.html" lang="pt-BR" hreflang="pt-BR" aria-label="Português" aria-current="page">
+              <img src="assets/flag-br.png" alt="" width="20" height="14" />PT
+            </a>
+            <a href="en.html" lang="en" hreflang="en" aria-label="English">
+              <img src="assets/flag-us.png" alt="" width="20" height="11" />EN
+            </a>
+          </div>
           <div class="eyebrow"><i></i> Engenharia de software</div>
           <h1>Lucas Vieira<span class="period">.</span></h1>
           <p class="lead">Desenvolvedor PHP e Java.</p>
@@ -304,13 +324,13 @@
               />LinkedIn
             </a>
 
-            <span></span
-            ><small
-              ><svg class="icon" aria-hidden="true">
+            <span aria-hidden="true"></span>
+            <a class="city-link" href="https://www.google.com/maps/search/?api=1&amp;query=Navegantes%2C+Santa+Catarina%2C+Brasil" target="_blank" rel="noopener noreferrer" aria-label="Ver Navegantes, Santa Catarina, Brasil no Google Maps (abre em nova aba)">
+              <svg class="icon" aria-hidden="true">
                 <use href="assets/icons.svg#geo-alt"></use>
               </svg>
-              Navegantes, SC</small
-            >
+              Navegantes, Santa Catarina, Brasil
+            </a>
           </div>
         </div>
         <figure class="portrait">
@@ -502,14 +522,6 @@
                 width="24"
                 height="24"
               />Livewire
-            </li>
-            <li>
-              <img
-                src="assets/tools/laravel.svg"
-                alt=""
-                width="24"
-                height="24"
-              />Laravel Jetstream
             </li>
             <li>
               <img
@@ -759,7 +771,7 @@
         <h2>Experiência<span>.</span></h2>
         <article class="job">
           <div class="dates">
-            Fev 2020 — atual<small>Navegantes, SC · Remoto</small>
+            Fev 2020 — atual<small><a class="city-link" href="https://www.google.com/maps/search/?api=1&amp;query=Navegantes%2C+Santa+Catarina%2C+Brasil" target="_blank" rel="noopener noreferrer" aria-label="Ver Navegantes, Santa Catarina, Brasil no Google Maps (abre em nova aba)">Navegantes, Santa Catarina, Brasil</a> · Remoto</small>
           </div>
           <div>
             <div class="company-heading">
@@ -843,7 +855,7 @@
           </summary>
           <article class="job">
             <div class="dates">
-              Mar 2018 — Fev 2021<small>Navegantes, SC · Presencial</small>
+              Mar 2018 — Fev 2021<small><a class="city-link" href="https://www.google.com/maps/search/?api=1&amp;query=Navegantes%2C+Santa+Catarina%2C+Brasil" target="_blank" rel="noopener noreferrer" aria-label="Ver Navegantes, Santa Catarina, Brasil no Google Maps (abre em nova aba)">Navegantes, Santa Catarina, Brasil</a> · Presencial</small>
             </div>
             <div>
               <div class="company-heading">

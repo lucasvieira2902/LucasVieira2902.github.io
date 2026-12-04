@@ -1,3 +1,10 @@
+const languageLinks = document.querySelectorAll(".language-switch a");
+function updateLanguageLinks() {
+  for (const link of languageLinks) link.hash = location.hash;
+}
+window.addEventListener("hashchange", updateLanguageLinks);
+updateLanguageLinks();
+
 const links = [...document.querySelectorAll("nav a")];
 const sheet = document.querySelector("#mobile-navigation");
 const sectionLinks = [...sheet.querySelectorAll("nav a")];
@@ -23,8 +30,8 @@ function updateNavigation() {
   menuTrigger.setAttribute(
     "aria-label",
     inMenu
-      ? "Mais, seção atual: " + sectionLinks[index].textContent
-      : "Mais seções",
+      ? menuTrigger.dataset.currentLabel + ": " + sectionLinks[index].textContent
+      : menuTrigger.dataset.moreLabel,
   );
   for (const link of links) {
     if (link.hash === sectionLinks[index].hash)
